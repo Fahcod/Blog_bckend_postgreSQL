@@ -1,0 +1,5 @@
+
+# files and folders to exclude
+.env
+
+node_modules
